@@ -142,7 +142,7 @@ cases also cover how the server turns parsed rows into the `summary` line.
 
 ## ARTEX configuration
 
-1. ARTEX management UI → **System → MCP** → add an HTTP remote MCP server.
+1. ARTEX  UI →management **System → MCP** → add an HTTP remote MCP server.
 2. Name it `ARTEX Kali MCP`.
 3. Endpoint: `cat config.json` (the `endpoint` value).
 4. Header: `Authorization=Bearer <token>` from `cat mcp.token`.
